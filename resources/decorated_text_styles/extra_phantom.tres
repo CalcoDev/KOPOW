@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="DecoratedTextStyle" format=3 uid="uid://blnjbx15cy2ga"]
+
+[ext_resource type="Script" uid="uid://csanon2f53fhm" path="res://scripts/ui/decorated_label/scripts/decorated_text_style.gd" id="1"]
+
+[sub_resource type="Gradient" id="Gradient_face"]
+offsets = PackedFloat32Array(0, 0.52, 1)
+colors = PackedColorArray(1, 1, 0.65, 1, 1, 0.83, 0.23, 1, 1, 0.42, 0.055, 1)
+
+[resource]
+script = ExtResource("1")
+face_gradient = SubResource("Gradient_face")
+outer_outline_1_enabled = true
+outer_outline_1_thickness = 3.2
+outer_outline_1_color = Color(0.83, 0.07, 0.08, 1)
+outer_outline_2_enabled = true
+outer_outline_2_color = Color(0.33, 0.016, 0.039, 1)
+outer_outline_2_softness = 1.35
+outer_glow_enabled = true
+outer_glow_color = Color(1, 0.14, 0.17, 1)
+outer_glow_opacity = 1.0
+outer_glow_radius = 28.0
+outer_glow_spread = 3.0
+outer_glow_falloff = 0.78
+outer_glow_use_outlines = true
+drop_shadow_enabled = true
+drop_shadow_opacity = 0.85
+drop_shadow_offset = Vector2(4, 9)
+drop_shadow_radius = 15.0
+drop_shadow_spread = 3.0
+inner_glow_enabled = true
+inner_glow_color = Color(1, 0.92, 0.47, 1)
+inner_glow_opacity = 0.28
+inner_glow_radius = 3.0

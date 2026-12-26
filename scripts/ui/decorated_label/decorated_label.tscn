@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/decorated_label/scripts/decorated_label.gd" id="1_label"]
+[ext_resource type="PackedScene" path="res://scripts/ui/decorated_label/render_surface.tscn" id="2_surface"]
+
+[node name="DecoratedLabel" type="Control"]
+mouse_filter = 2
+script = ExtResource("1_label")
+
+[node name="RenderSurface" parent="." instance=ExtResource("2_surface")]
+layout_mode = 0

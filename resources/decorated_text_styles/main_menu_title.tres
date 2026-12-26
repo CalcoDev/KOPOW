@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="DecoratedTextStyle" format=3 uid="uid://dy1n0p10lab5h"]
+
+[ext_resource type="Script" uid="uid://csanon2f53fhm" path="res://scripts/ui/decorated_label/scripts/decorated_text_style.gd" id="1_style"]
+
+[sub_resource type="Gradient" id="Gradient_face"]
+offsets = PackedFloat32Array(0, 0.18, 0.36, 0.54, 0.76, 1)
+colors = PackedColorArray(0.21, 0.012, 0.045, 1, 0.62, 0.018, 0.07, 1, 0.9, 0.037, 0.085, 1, 0.79, 0.018, 0.061, 1, 0.43, 0.01, 0.054, 1, 0.23, 0.009, 0.045, 1)
+
+[resource]
+script = ExtResource("1_style")
+face_gradient = SubResource("Gradient_face")
+face_gradient_angle = 8.0
+inner_outline_enabled = true
+inner_outline_thickness = 0.85
+inner_outline_color = Color(1, 0.46, 0.29, 1)
+inner_outline_opacity = 0.27
+outer_outline_1_enabled = true
+outer_outline_1_thickness = 0.95
+outer_outline_1_color = Color(1, 0.92, 0.87, 1)
+outer_outline_1_opacity = 0.88
+outer_glow_enabled = true
+outer_glow_color = Color(1, 0.93, 0.88, 1)
+outer_glow_opacity = 0.92
+outer_glow_radius = 18.0
+outer_glow_spread = 3.2
+outer_glow_falloff = 0.63
+drop_shadow_enabled = true
+drop_shadow_color = Color(0.72, 0.08, 0.19, 1)
+drop_shadow_opacity = 0.35
+drop_shadow_offset = Vector2(0, 3)
+drop_shadow_radius = 24.0
+drop_shadow_spread = 4.0
+bevel_enabled = true
+bevel_highlight_color = Color(1, 0.56, 0.39, 1)
+bevel_shadow_color = Color(0.21, 0.01, 0.045, 1)
+bevel_light_direction = -105.0
+bevel_depth = 0.9
+bevel_width = 1.65
+bevel_strength = 0.42

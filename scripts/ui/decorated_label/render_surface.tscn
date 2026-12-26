@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/decorated_label/scripts/render_surface.gd" id="1_surface"]
+[ext_resource type="Script" path="res://scripts/ui/decorated_label/scripts/glyph_layout.gd" id="2_glyphs"]
+[ext_resource type="Shader" path="res://scripts/ui/decorated_label/shaders/display.gdshader" id="3_display"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBox_glyphs"]
+
+[sub_resource type="ShaderMaterial" id="Material_display"]
+shader = ExtResource("3_display")
+
+[node name="RenderSurface" type="Control"]
+mouse_filter = 2
+script = ExtResource("1_surface")
+
+[node name="Mask" type="SubViewport" parent="."]
+disable_3d = true
+transparent_bg = true
+gui_disable_input = true
+size = Vector2i(2, 2)
+render_target_update_mode = 0
+
+[node name="Glyphs" type="Label" parent="Mask"]
+auto_translate_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_constants/outline_size = 0
+theme_override_constants/shadow_outline_size = 0
+theme_override_constants/paragraph_spacing = 0
+theme_override_styles/normal = SubResource("StyleBox_glyphs")
+script = ExtResource("2_glyphs")
+
+[node name="Output" type="ColorRect" parent="."]
+visible = false
+material = SubResource("Material_display")
+layout_mode = 0
+mouse_filter = 2

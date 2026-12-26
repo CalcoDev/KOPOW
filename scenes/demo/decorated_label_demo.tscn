@@ -1,0 +1,203 @@
+[gd_scene format=3 uid="uid://tjul2im66mv6"]
+
+[ext_resource type="PackedScene" path="res://scripts/ui/decorated_label/decorated_label.tscn" id="1_label"]
+[ext_resource type="FontFile" uid="uid://btskkbjaa66lj" path="res://resources/fonts/Cormorant Garamond/CormorantGaramond-Bold.ttf" id="2_serif"]
+[ext_resource type="Resource" path="res://resources/decorated_text_styles/easy.tres" id="easy"]
+[ext_resource type="Resource" path="res://resources/decorated_text_styles/elegant_title.tres" id="elegant_title"]
+[ext_resource type="Resource" path="res://resources/decorated_text_styles/extra.tres" id="extra"]
+[ext_resource type="Resource" path="res://resources/decorated_text_styles/extra_phantom.tres" id="extra_phantom"]
+[ext_resource type="Resource" path="res://resources/decorated_text_styles/hard.tres" id="hard"]
+[ext_resource type="Resource" path="res://resources/decorated_text_styles/lunatic.tres" id="lunatic"]
+[ext_resource type="Resource" path="res://resources/decorated_text_styles/normal.tres" id="normal"]
+[ext_resource type="Resource" path="res://resources/decorated_text_styles/touhou_hud.tres" id="touhou_hud"]
+
+[node name="DecoratedLabelDemo" type="Control" unique_id=137586732]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dusk" type="ColorRect" parent="." unique_id=1470334639]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.065, 0.069, 0.11, 1)
+
+[node name="Parchment" type="ColorRect" parent="." unique_id=1841818916]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.59
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.94, 0.887, 0.83, 1)
+
+[node name="DifficultyHeading" type="Label" parent="." unique_id=1954972775]
+layout_mode = 1
+offset_left = 80.0
+offset_top = 55.0
+offset_right = 1045.0
+offset_bottom = 103.0
+theme_override_colors/font_color = Color(0.68, 0.7, 0.83, 1)
+theme_override_font_sizes/font_size = 27
+text = "DIFFICULTY"
+horizontal_alignment = 1
+
+[node name="DifficultyRule" type="ColorRect" parent="." unique_id=15506124]
+layout_mode = 1
+offset_left = 165.0
+offset_top = 106.0
+offset_right = 960.0
+offset_bottom = 108.0
+mouse_filter = 2
+color = Color(0.31, 0.29, 0.43, 1)
+
+[node name="Easy" parent="." unique_id=561786328 instance=ExtResource("1_label")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 135.0
+offset_top = 125.0
+offset_right = 990.0
+offset_bottom = 253.0
+text = "Easy"
+font = ExtResource("2_serif")
+font_size = 103
+horizontal_alignment = 1
+vertical_alignment = 1
+style = ExtResource("easy")
+
+[node name="Normal" parent="." unique_id=104404805 instance=ExtResource("1_label")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 135.0
+offset_top = 264.0
+offset_right = 990.0
+offset_bottom = 392.0
+text = "Normal"
+font = ExtResource("2_serif")
+font_size = 103
+horizontal_alignment = 1
+vertical_alignment = 1
+style = ExtResource("normal")
+
+[node name="Hard" parent="." unique_id=1837096517 instance=ExtResource("1_label")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 135.0
+offset_top = 403.0
+offset_right = 990.0
+offset_bottom = 531.0
+text = "Hard"
+font = ExtResource("2_serif")
+font_size = 103
+horizontal_alignment = 1
+vertical_alignment = 1
+style = ExtResource("hard")
+
+[node name="Lunatic" parent="." unique_id=1499691042 instance=ExtResource("1_label")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 135.0
+offset_top = 542.0
+offset_right = 990.0
+offset_bottom = 670.0
+text = "Lunatic"
+font = ExtResource("2_serif")
+font_size = 103
+horizontal_alignment = 1
+vertical_alignment = 1
+style = ExtResource("lunatic")
+
+[node name="Extra" parent="." unique_id=997836614 instance=ExtResource("1_label")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 135.0
+offset_top = 681.0
+offset_right = 990.0
+offset_bottom = 809.0
+text = "Extra"
+font = ExtResource("2_serif")
+font_size = 103
+horizontal_alignment = 1
+vertical_alignment = 1
+style = ExtResource("extra")
+
+[node name="ExtraPhantom" parent="." unique_id=212989847 instance=ExtResource("1_label")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 135.0
+offset_top = 820.0
+offset_right = 990.0
+offset_bottom = 948.0
+text = "Extra Phantom"
+font = ExtResource("2_serif")
+font_size = 103
+horizontal_alignment = 1
+vertical_alignment = 1
+style = ExtResource("extra_phantom")
+
+[node name="Title" parent="." unique_id=501834582 instance=ExtResource("1_label")]
+layout_mode = 1
+anchor_left = 0.59
+anchor_right = 0.59
+offset_left = 38.0
+offset_top = 98.0
+offset_right = 740.0
+offset_bottom = 410.0
+text = "Vermilion
+Afterglow"
+font = ExtResource("2_serif")
+font_size = 118
+horizontal_alignment = 1
+vertical_alignment = 1
+line_spacing = -1
+style = ExtResource("elegant_title")
+
+[node name="LightRule" type="ColorRect" parent="." unique_id=1164209995]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.59
+anchor_right = 0.59
+offset_left = 83.0
+offset_top = 442.0
+offset_right = 695.0
+offset_bottom = 444.0
+mouse_filter = 2
+color = Color(0.65, 0.42, 0.43, 1)
+
+[node name="Hud" parent="." unique_id=1068946878 instance=ExtResource("1_label")]
+layout_mode = 1
+anchor_left = 0.59
+anchor_right = 0.59
+offset_left = 102.0
+offset_top = 475.0
+offset_right = 680.0
+offset_bottom = 622.0
+text = "Score   012 840
+Graze        036"
+font_size = 45
+vertical_alignment = 1
+line_spacing = -1
+raster_scale = 4
+style = ExtResource("touhou_hud")
+
+[node name="LightSample" parent="." unique_id=1182466212 instance=ExtResource("1_label")]
+layout_mode = 1
+anchor_left = 0.59
+anchor_right = 0.59
+offset_left = 42.0
+offset_top = 722.0
+offset_right = 735.0
+offset_bottom = 869.0
+text = "Extra Phantom"
+font = ExtResource("2_serif")
+font_size = 82
+horizontal_alignment = 1
+vertical_alignment = 1
+style = ExtResource("extra_phantom")

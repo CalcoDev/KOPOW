@@ -1,0 +1,237 @@
+[gd_scene format=3 uid="uid://dbwejdhnhqqoq"]
+
+[ext_resource type="Texture2D" uid="uid://dv4chgl37f3ax" path="res://assets/img/ui/pine-bg/kyle-glenn-SrASYZZpyjw-unsplash.jpg" id="1_uhagc"]
+[ext_resource type="Script" uid="uid://u4xpkq0317vk" path="res://scripts/ui/main_menu.gd" id="1_wb0q5"]
+[ext_resource type="Texture2D" uid="uid://bcg8jtncbrt41" path="res://assets/img/ui/front_background.png" id="3_877pj"]
+[ext_resource type="FontFile" uid="uid://bgregohecoxjx" path="res://resources/fonts/Cormorant Garamond/CormorantGaramond-SemiBoldItalic.ttf" id="3_subtitle"]
+[ext_resource type="Texture2D" uid="uid://co5ltm11n4s0" path="res://assets/img/ui/obeya_nineslice.png" id="4_m1kxf"]
+[ext_resource type="FontFile" uid="uid://btskkbjaa66lj" path="res://resources/fonts/Cormorant Garamond/CormorantGaramond-Bold.ttf" id="5_btxxm"]
+[ext_resource type="Texture2D" uid="uid://bt66f4bh5nilw" path="res://assets/img/ui/pinecone_button_select_red.png" id="6_wb0q5"]
+[ext_resource type="PackedScene" path="res://scripts/ui/decorated_label/decorated_label.tscn" id="7_decorated"]
+[ext_resource type="Resource" uid="uid://dy1n0p10lab5h" path="res://resources/decorated_text_styles/main_menu_title.tres" id="8_title_style"]
+[ext_resource type="FontFile" uid="uid://cgt3k8tyaxnlf" path="res://resources/fonts/Obeya Title Mincho/ObeyaTitleMincho.ttf" id="9_mincho"]
+[ext_resource type="Resource" uid="uid://doglktet3g3xw" path="res://resources/decorated_text_styles/main_menu_japanese.tres" id="10_japanese_style"]
+[ext_resource type="Resource" path="res://assets/generated/baked/Center_i37h8.res" id="Bake_Center"]
+[ext_resource type="Resource" path="res://assets/generated/baked/Closing_wivf1.res" id="Bake_Closing"]
+[ext_resource type="Resource" path="res://assets/generated/baked/Opening_4bspm.res" id="Bake_Opening"]
+[ext_resource type="Resource" path="res://assets/generated/baked/Title_yd1q6.res" id="Bake_Title"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_subtitle"]
+font = ExtResource("3_subtitle")
+font_size = 51
+font_color = Color(0.4, 0.046, 0.099, 1)
+shadow_size = 3
+shadow_color = Color(1, 0.91, 0.86, 0.74)
+shadow_offset = Vector2(0, 1)
+
+[sub_resource type="SystemFont" id="SystemFont_uhagc"]
+font_names = PackedStringArray("Comic Sans MS")
+
+[sub_resource type="LabelSettings" id="LabelSettings_wb0q5"]
+font = ExtResource("5_btxxm")
+font_size = 83
+font_color = Color(1, 0, 0.007843138, 1)
+
+[node name="MainMenu" type="Node2D" unique_id=1573056341]
+script = ExtResource("1_wb0q5")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=598120096]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=590734922]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 0.9033333, 0.8, 1)
+
+[node name="KyleGlennSrAsyzZpyjwUnsplash" type="Sprite2D" parent="CanvasLayer" unique_id=677904378]
+visible = false
+self_modulate = Color(1, 1, 1, 0.6117647)
+position = Vector2(1059, 529.00006)
+scale = Vector2(0.45918873, 0.45918873)
+texture = ExtResource("1_uhagc")
+
+[node name="01MainMenu" type="Sprite2D" parent="CanvasLayer" unique_id=24400551]
+position = Vector2(960, 540)
+texture = ExtResource("3_877pj")
+
+[node name="Japanese" type="Control" parent="CanvasLayer" unique_id=2082625510]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 349.0
+offset_top = 144.0
+offset_right = 1595.0
+offset_bottom = 528.0
+scale = Vector2(0.606442, 0.606442)
+mouse_filter = 2
+
+[node name="Opening" parent="CanvasLayer/Japanese" unique_id=314099257 instance=ExtResource("7_decorated")]
+modulate = Color(1, 1, 1, 0.59)
+anchors_preset = 0
+offset_top = 43.0
+offset_right = 460.0
+offset_bottom = 353.0
+text = "魂方"
+font = ExtResource("9_mincho")
+font_size = 228
+horizontal_alignment = 1
+vertical_alignment = 1
+character_spacing = -4
+style = ExtResource("10_japanese_style")
+use_baked = true
+baked_snapshot = ExtResource("Bake_Opening")
+
+[node name="Center" parent="CanvasLayer/Japanese" unique_id=423769619 instance=ExtResource("7_decorated")]
+modulate = Color(1, 1, 1, 0.89)
+anchors_preset = 0
+offset_left = 430.0
+offset_top = -37.0
+offset_right = 806.0
+offset_bottom = 336.0
+text = "大"
+font = ExtResource("9_mincho")
+font_size = 343
+horizontal_alignment = 1
+vertical_alignment = 1
+character_spacing = -4
+style = ExtResource("10_japanese_style")
+use_baked = true
+baked_snapshot = ExtResource("Bake_Center")
+
+[node name="Closing" parent="CanvasLayer/Japanese" unique_id=964589445 instance=ExtResource("7_decorated")]
+modulate = Color(1, 1, 1, 0.57)
+anchors_preset = 0
+offset_left = 783.0
+offset_top = 43.0
+offset_right = 1245.0
+offset_bottom = 353.0
+text = "部屋"
+font = ExtResource("9_mincho")
+font_size = 228
+horizontal_alignment = 1
+vertical_alignment = 1
+character_spacing = -4
+style = ExtResource("10_japanese_style")
+use_baked = true
+baked_snapshot = ExtResource("Bake_Closing")
+
+[node name="Title" parent="CanvasLayer" unique_id=803448197 instance=ExtResource("7_decorated")]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 128.0
+offset_top = 276.0
+offset_right = 1302.0
+offset_bottom = 472.0
+text = "Konhou Oobeya"
+font = ExtResource("5_btxxm")
+font_size = 161
+horizontal_alignment = 1
+vertical_alignment = 1
+style = ExtResource("8_title_style")
+use_baked = true
+baked_snapshot = ExtResource("Bake_Title")
+
+[node name="English Subtitle" type="Label" parent="CanvasLayer" unique_id=293899063]
+offset_left = 155.0
+offset_top = 453.0
+offset_right = 1275.0
+offset_bottom = 544.0
+text = "Paraphernalia of an 
+Oneiric Wunderkammer"
+label_settings = SubResource("LabelSettings_subtitle")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Credit Text" type="RichTextLabel" parent="CanvasLayer" unique_id=124916712]
+offset_left = 392.0
+offset_top = 939.0
+offset_right = 1416.0
+offset_bottom = 1090.0
+theme_override_colors/default_color = Color(1, 0, 0.008924484, 1)
+theme_override_fonts/normal_font = SubResource("SystemFont_uhagc")
+theme_override_font_sizes/normal_font_size = 30
+text = "@2026, 2027 Team Obeya / Developed by Team Obeya"
+scroll_active = false
+autowrap_mode = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=1154690626]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_left = 1281.0
+offset_top = 114.0
+offset_right = 1789.0
+offset_bottom = 924.0
+
+[node name="Start" type="Label" parent="CanvasLayer/Control" unique_id=1425105678]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -256.0
+offset_top = -6.0
+offset_right = -37.0
+offset_bottom = 95.0
+grow_horizontal = 0
+text = "Start"
+label_settings = SubResource("LabelSettings_wb0q5")
+
+[node name="Score" type="Label" parent="CanvasLayer/Control" unique_id=1676508433]
+layout_mode = 0
+offset_left = 2071.0
+offset_top = 123.0
+offset_right = 2111.0
+offset_bottom = 146.0
+text = "Start"
+
+[node name="Credit" type="Label" parent="CanvasLayer/Control" unique_id=1717422341]
+layout_mode = 0
+offset_left = 2071.0
+offset_top = 123.0
+offset_right = 2111.0
+offset_bottom = 146.0
+text = "Start"
+
+[node name="Options" type="Label" parent="CanvasLayer/Control" unique_id=756163797]
+layout_mode = 0
+offset_left = 2071.0
+offset_top = 123.0
+offset_right = 2111.0
+offset_bottom = 146.0
+text = "Start"
+
+[node name="Quit" type="Label" parent="CanvasLayer/Control" unique_id=1769186041]
+layout_mode = 0
+offset_left = 2071.0
+offset_top = 123.0
+offset_right = 2111.0
+offset_bottom = 146.0
+text = "Start"
+
+[node name="PineconeButtonSelect" type="Sprite2D" parent="CanvasLayer/Control" unique_id=330330401]
+position = Vector2(219, 45)
+scale = Vector2(0.7470757, 0.7470757)
+texture = ExtResource("6_wb0q5")
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=1558207094]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="NinePatchRect" type="NinePatchRect" parent="CanvasLayer/MarginContainer" unique_id=1280496243]
+layout_mode = 2
+texture = ExtResource("4_m1kxf")
+patch_margin_left = 98
+patch_margin_top = 91
+patch_margin_right = 98
+patch_margin_bottom = 91
