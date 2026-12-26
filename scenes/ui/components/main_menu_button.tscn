@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://doernwahjq6im"]
+
+[ext_resource type="Script" uid="uid://b2pi7tymky54h" path="res://scripts/ui/main_menu_button.gd" id="1_button"]
+[ext_resource type="FontFile" uid="uid://btskkbjaa66lj" path="res://resources/fonts/Cormorant Garamond/CormorantGaramond-Bold.ttf" id="2_font"]
+[ext_resource type="Texture2D" uid="uid://mgnpfbcjr36w" path="res://assets/img/ui/pinecone_button_select.png" id="3_pinecone"]
+[ext_resource type="Texture2D" uid="uid://jgru88fv5p1f" path="res://assets/img/ui/menu_branch_rule.png" id="4_rule"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBox_spacing"]
+content_margin_left = 64.0
+content_margin_top = 0.0
+content_margin_right = 16.0
+content_margin_bottom = 10.0
+
+[sub_resource type="Gradient" id="Gradient_marker_halo"]
+colors = PackedColorArray(0.94, 0.83, 0.54, 0.68, 0.92, 0.85, 0.57, 0)
+
+[sub_resource type="GradientTexture2D" id="Texture_marker_halo"]
+gradient = SubResource("Gradient_marker_halo")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[node name="MainMenuButton" type="Button" unique_id=1382568833]
+custom_minimum_size = Vector2(376, 104)
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.9, 0.92, 0.77, 1)
+theme_override_colors/font_focus_color = Color(0.98, 0.97, 0.81, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.91, 0.63, 1)
+theme_override_colors/font_hover_color = Color(0.98, 0.97, 0.81, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.12, 0.08, 0.85)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBox_spacing")
+theme_override_styles/pressed = SubResource("StyleBox_spacing")
+theme_override_styles/hover = SubResource("StyleBox_spacing")
+theme_override_styles/focus = SubResource("StyleBox_spacing")
+alignment = 0
+script = ExtResource("1_button")
+
+[node name="BranchRule" type="TextureRect" parent="." unique_id=213845625]
+self_modulate = Color(0.73, 0.8, 0.59, 0.82)
+show_behind_parent = true
+texture_filter = 2
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 15.0
+offset_top = -33.0
+offset_bottom = -9.0
+mouse_filter = 2
+texture = ExtResource("4_rule")
+expand_mode = 1
+
+[node name="SelectionMarker" type="Control" parent="." unique_id=1481894354]
+visible = false
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 8.0
+offset_top = -32.0
+offset_right = 62.0
+offset_bottom = 22.0
+mouse_filter = 2
+
+[node name="Halo" type="TextureRect" parent="SelectionMarker" unique_id=1948030493]
+texture_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("Texture_marker_halo")
+expand_mode = 1
+
+[node name="Pinecone" type="TextureRect" parent="SelectionMarker" unique_id=655623409]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_pinecone")
+expand_mode = 1
+stretch_mode = 5

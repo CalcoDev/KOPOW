@@ -4,7 +4,7 @@
 
 [sub_resource type="Gradient" id="Gradient_face"]
 offsets = PackedFloat32Array(0, 0.18, 0.36, 0.54, 0.76, 1)
-colors = PackedColorArray(0.21, 0.012, 0.045, 1, 0.62, 0.018, 0.07, 1, 0.9, 0.037, 0.085, 1, 0.79, 0.018, 0.061, 1, 0.43, 0.01, 0.054, 1, 0.23, 0.009, 0.045, 1)
+colors = PackedColorArray(0.055, 0.15, 0.095, 1, 0.14, 0.32, 0.18, 1, 0.25, 0.45, 0.23, 1, 0.12, 0.33, 0.21, 1, 0.058, 0.21, 0.14, 1, 0.045, 0.13, 0.091, 1)
 
 [resource]
 script = ExtResource("1_style")
@@ -12,27 +12,27 @@ face_gradient = SubResource("Gradient_face")
 face_gradient_angle = 8.0
 inner_outline_enabled = true
 inner_outline_thickness = 0.85
-inner_outline_color = Color(1, 0.46, 0.29, 1)
-inner_outline_opacity = 0.27
+inner_outline_color = Color(0.76, 0.88, 0.55, 1)
+inner_outline_opacity = 0.53
 outer_outline_1_enabled = true
-outer_outline_1_thickness = 0.95
-outer_outline_1_color = Color(1, 0.92, 0.87, 1)
+outer_outline_1_thickness = 1.5
+outer_outline_1_color = Color(0.9, 0.93, 0.72, 1)
 outer_outline_1_opacity = 0.88
 outer_glow_enabled = true
-outer_glow_color = Color(1, 0.93, 0.88, 1)
-outer_glow_opacity = 0.92
+outer_glow_color = Color(0.77, 0.87, 0.62, 1)
+outer_glow_opacity = 0.81
 outer_glow_radius = 18.0
 outer_glow_spread = 3.2
 outer_glow_falloff = 0.63
 drop_shadow_enabled = true
-drop_shadow_color = Color(0.72, 0.08, 0.19, 1)
-drop_shadow_opacity = 0.35
+drop_shadow_color = Color(0.045, 0.12, 0.077, 1)
+drop_shadow_opacity = 0.67
 drop_shadow_offset = Vector2(0, 3)
 drop_shadow_radius = 24.0
 drop_shadow_spread = 4.0
 bevel_enabled = true
-bevel_highlight_color = Color(1, 0.56, 0.39, 1)
-bevel_shadow_color = Color(0.21, 0.01, 0.045, 1)
+bevel_highlight_color = Color(0.78, 0.89, 0.54, 1)
+bevel_shadow_color = Color(0.039, 0.108, 0.073, 1)
 bevel_light_direction = -105.0
 bevel_depth = 0.9
 bevel_width = 1.65

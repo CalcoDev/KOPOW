@@ -1,69 +1,79 @@
 [gd_scene format=3 uid="uid://dbwejdhnhqqoq"]
 
-[ext_resource type="Texture2D" uid="uid://dv4chgl37f3ax" path="res://assets/img/ui/pine-bg/kyle-glenn-SrASYZZpyjw-unsplash.jpg" id="1_uhagc"]
 [ext_resource type="Script" uid="uid://u4xpkq0317vk" path="res://scripts/ui/main_menu.gd" id="1_wb0q5"]
-[ext_resource type="Texture2D" uid="uid://bcg8jtncbrt41" path="res://assets/img/ui/front_background.png" id="3_877pj"]
 [ext_resource type="FontFile" uid="uid://bgregohecoxjx" path="res://resources/fonts/Cormorant Garamond/CormorantGaramond-SemiBoldItalic.ttf" id="3_subtitle"]
-[ext_resource type="Texture2D" uid="uid://co5ltm11n4s0" path="res://assets/img/ui/obeya_nineslice.png" id="4_m1kxf"]
 [ext_resource type="FontFile" uid="uid://btskkbjaa66lj" path="res://resources/fonts/Cormorant Garamond/CormorantGaramond-Bold.ttf" id="5_btxxm"]
-[ext_resource type="Texture2D" uid="uid://bt66f4bh5nilw" path="res://assets/img/ui/pinecone_button_select_red.png" id="6_wb0q5"]
 [ext_resource type="PackedScene" path="res://scripts/ui/decorated_label/decorated_label.tscn" id="7_decorated"]
 [ext_resource type="Resource" uid="uid://dy1n0p10lab5h" path="res://resources/decorated_text_styles/main_menu_title.tres" id="8_title_style"]
 [ext_resource type="FontFile" uid="uid://cgt3k8tyaxnlf" path="res://resources/fonts/Obeya Title Mincho/ObeyaTitleMincho.ttf" id="9_mincho"]
 [ext_resource type="Resource" uid="uid://doglktet3g3xw" path="res://resources/decorated_text_styles/main_menu_japanese.tres" id="10_japanese_style"]
-[ext_resource type="Resource" path="res://assets/generated/baked/Center_i37h8.res" id="Bake_Center"]
-[ext_resource type="Resource" path="res://assets/generated/baked/Closing_wivf1.res" id="Bake_Closing"]
-[ext_resource type="Resource" path="res://assets/generated/baked/Opening_4bspm.res" id="Bake_Opening"]
-[ext_resource type="Resource" path="res://assets/generated/baked/Title_yd1q6.res" id="Bake_Title"]
+[ext_resource type="Texture2D" uid="uid://bkliimhxpv7ue" path="res://assets/img/ui/forest-background.png" id="11_forest"]
+[ext_resource type="Script" uid="uid://c247pag8o0d83" path="res://scripts/ui/diagonal_menu_container.gd" id="12_layout"]
+[ext_resource type="PackedScene" path="res://scenes/ui/components/main_menu_button.tscn" id="13_button"]
+[ext_resource type="Resource" path="res://assets/generated/baked/Center_mpgq8.res" id="Bake_Center"]
+[ext_resource type="Resource" path="res://assets/generated/baked/Closing_2x6m0.res" id="Bake_Closing"]
+[ext_resource type="Resource" path="res://assets/generated/baked/Opening_jyd2d.res" id="Bake_Opening"]
+[ext_resource type="Resource" path="res://assets/generated/baked/Title_2ijd2.res" id="Bake_Title"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_subtitle"]
 font = ExtResource("3_subtitle")
-font_size = 51
-font_color = Color(0.4, 0.046, 0.099, 1)
-shadow_size = 3
-shadow_color = Color(1, 0.91, 0.86, 0.74)
-shadow_offset = Vector2(0, 1)
+font_size = 60
+font_color = Color(0.91, 0.92, 0.75, 1)
+outline_size = 3
+outline_color = Color(0.09, 0.18, 0.115, 0.95)
+shadow_size = 4
+shadow_color = Color(0.055, 0.1, 0.07, 0.84)
+shadow_offset = Vector2(0, 2)
 
-[sub_resource type="SystemFont" id="SystemFont_uhagc"]
-font_names = PackedStringArray("Comic Sans MS")
-
-[sub_resource type="LabelSettings" id="LabelSettings_wb0q5"]
+[sub_resource type="LabelSettings" id="LabelSettings_credit"]
 font = ExtResource("5_btxxm")
-font_size = 83
-font_color = Color(1, 0, 0.007843138, 1)
+font_size = 28
+font_color = Color(0.77, 0.81, 0.67, 1)
+outline_size = 2
+outline_color = Color(0.047, 0.09, 0.075, 0.86)
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_frame"]
+draw_center = false
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.68, 0.76, 0.58, 0.48)
 
 [node name="MainMenu" type="Node2D" unique_id=1573056341]
 script = ExtResource("1_wb0q5")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=598120096]
 
-[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=590734922]
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=692571275]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(1, 0.9033333, 0.8, 1)
+color = Color(0.8066667, 1, 0.8, 1)
 
-[node name="KyleGlennSrAsyzZpyjwUnsplash" type="Sprite2D" parent="CanvasLayer" unique_id=677904378]
-visible = false
-self_modulate = Color(1, 1, 1, 0.6117647)
-position = Vector2(1059, 529.00006)
-scale = Vector2(0.45918873, 0.45918873)
-texture = ExtResource("1_uhagc")
-
-[node name="01MainMenu" type="Sprite2D" parent="CanvasLayer" unique_id=24400551]
-position = Vector2(960, 540)
-texture = ExtResource("3_877pj")
+[node name="Forest" type="TextureRect" parent="CanvasLayer" unique_id=24400551]
+self_modulate = Color(0.84, 0.96, 0.87, 1)
+texture_filter = 2
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("11_forest")
+expand_mode = 1
+stretch_mode = 6
 
 [node name="Japanese" type="Control" parent="CanvasLayer" unique_id=2082625510]
 layout_mode = 3
 anchors_preset = 0
-offset_left = 349.0
-offset_top = 144.0
-offset_right = 1595.0
-offset_bottom = 528.0
-scale = Vector2(0.606442, 0.606442)
+offset_left = 226.0
+offset_top = 99.0
+offset_right = 1472.0
+offset_bottom = 483.0
+scale = Vector2(0.78, 0.78)
 mouse_filter = 2
 
 [node name="Opening" parent="CanvasLayer/Japanese" unique_id=314099257 instance=ExtResource("7_decorated")]
@@ -137,101 +147,69 @@ offset_left = 155.0
 offset_top = 453.0
 offset_right = 1275.0
 offset_bottom = 544.0
-text = "Paraphernalia of an 
+text = "Paraphernalia of an
 Oneiric Wunderkammer"
 label_settings = SubResource("LabelSettings_subtitle")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Credit Text" type="RichTextLabel" parent="CanvasLayer" unique_id=124916712]
-offset_left = 392.0
-offset_top = 939.0
-offset_right = 1416.0
-offset_bottom = 1090.0
-theme_override_colors/default_color = Color(1, 0, 0.008924484, 1)
-theme_override_fonts/normal_font = SubResource("SystemFont_uhagc")
-theme_override_font_sizes/normal_font_size = 30
-text = "@2026, 2027 Team Obeya / Developed by Team Obeya"
-scroll_active = false
-autowrap_mode = 0
+[node name="Credit Text" type="Label" parent="CanvasLayer" unique_id=124916712]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -72.0
+offset_bottom = -29.0
+text = "© 2026–2027 Team Obeya  ·  Developed by Team Obeya"
+label_settings = SubResource("LabelSettings_credit")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Control" type="Control" parent="CanvasLayer" unique_id=1154690626]
-visible = false
-layout_mode = 3
-anchors_preset = 0
-offset_left = 1281.0
-offset_top = 114.0
-offset_right = 1789.0
-offset_bottom = 924.0
-
-[node name="Start" type="Label" parent="CanvasLayer/Control" unique_id=1425105678]
-layout_mode = 1
-anchors_preset = 1
+[node name="Menu" type="Container" parent="CanvasLayer" unique_id=1154690626]
+anchors_preset = -1
 anchor_left = 1.0
+anchor_top = 0.13
 anchor_right = 1.0
-offset_left = -256.0
-offset_top = -6.0
-offset_right = -37.0
-offset_bottom = 95.0
-grow_horizontal = 0
+anchor_bottom = 0.86
+offset_left = -665.0
+offset_right = -63.0
+mouse_filter = 2
+script = ExtResource("12_layout")
+
+[node name="Start" parent="CanvasLayer/Menu" unique_id=1122523725 instance=ExtResource("13_button")]
+layout_mode = 2
 text = "Start"
-label_settings = SubResource("LabelSettings_wb0q5")
+action = &"start"
 
-[node name="Score" type="Label" parent="CanvasLayer/Control" unique_id=1676508433]
-layout_mode = 0
-offset_left = 2071.0
-offset_top = 123.0
-offset_right = 2111.0
-offset_bottom = 146.0
-text = "Start"
+[node name="Score" parent="CanvasLayer/Menu" unique_id=1619480319 instance=ExtResource("13_button")]
+layout_mode = 2
+text = "Score"
+action = &"score"
 
-[node name="Credit" type="Label" parent="CanvasLayer/Control" unique_id=1717422341]
-layout_mode = 0
-offset_left = 2071.0
-offset_top = 123.0
-offset_right = 2111.0
-offset_bottom = 146.0
-text = "Start"
+[node name="Credit" parent="CanvasLayer/Menu" unique_id=1102088643 instance=ExtResource("13_button")]
+layout_mode = 2
+text = "Credit"
+action = &"credit"
 
-[node name="Options" type="Label" parent="CanvasLayer/Control" unique_id=756163797]
-layout_mode = 0
-offset_left = 2071.0
-offset_top = 123.0
-offset_right = 2111.0
-offset_bottom = 146.0
-text = "Start"
+[node name="Options" parent="CanvasLayer/Menu" unique_id=1823828338 instance=ExtResource("13_button")]
+layout_mode = 2
+text = "Options"
+action = &"options"
 
-[node name="Quit" type="Label" parent="CanvasLayer/Control" unique_id=1769186041]
-layout_mode = 0
-offset_left = 2071.0
-offset_top = 123.0
-offset_right = 2111.0
-offset_bottom = 146.0
-text = "Start"
+[node name="Quit" parent="CanvasLayer/Menu" unique_id=197560563 instance=ExtResource("13_button")]
+layout_mode = 2
+text = "Quit"
+action = &"quit"
 
-[node name="PineconeButtonSelect" type="Sprite2D" parent="CanvasLayer/Control" unique_id=330330401]
-position = Vector2(219, 45)
-scale = Vector2(0.7470757, 0.7470757)
-texture = ExtResource("6_wb0q5")
-
-[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=1558207094]
-visible = false
+[node name="Frame" type="Panel" parent="CanvasLayer" unique_id=1558207094]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 17.0
+offset_top = 17.0
+offset_right = -17.0
+offset_bottom = -17.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/margin_left = 16
-theme_override_constants/margin_top = 16
-theme_override_constants/margin_right = 16
-theme_override_constants/margin_bottom = 16
-
-[node name="NinePatchRect" type="NinePatchRect" parent="CanvasLayer/MarginContainer" unique_id=1280496243]
-layout_mode = 2
-texture = ExtResource("4_m1kxf")
-patch_margin_left = 98
-patch_margin_top = 91
-patch_margin_right = 98
-patch_margin_bottom = 91
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBox_frame")
