@@ -4,6 +4,7 @@
 [ext_resource type="FontFile" uid="uid://btskkbjaa66lj" path="res://resources/fonts/Cormorant Garamond/CormorantGaramond-Bold.ttf" id="2_font"]
 [ext_resource type="Texture2D" uid="uid://mgnpfbcjr36w" path="res://assets/img/ui/pinecone_button_select.png" id="3_pinecone"]
 [ext_resource type="Texture2D" uid="uid://jgru88fv5p1f" path="res://assets/img/ui/menu_branch_rule.png" id="4_rule"]
+[ext_resource type="PackedScene" path="res://scenes/ui/components/menu_text.tscn" id="5_text"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBox_spacing"]
 content_margin_left = 64.0
@@ -12,7 +13,7 @@ content_margin_right = 16.0
 content_margin_bottom = 10.0
 
 [sub_resource type="Gradient" id="Gradient_marker_halo"]
-colors = PackedColorArray(0.94, 0.83, 0.54, 0.68, 0.92, 0.85, 0.57, 0)
+colors = PackedColorArray(0.94, 0.37, 0.31, 0.55, 1, 0.67, 0.48, 0)
 
 [sub_resource type="GradientTexture2D" id="Texture_marker_halo"]
 gradient = SubResource("Gradient_marker_halo")
@@ -23,12 +24,7 @@ fill_to = Vector2(0.5, 0)
 [node name="MainMenuButton" type="Button" unique_id=1382568833]
 custom_minimum_size = Vector2(376, 104)
 mouse_default_cursor_shape = 2
-theme_override_colors/font_color = Color(0.9, 0.92, 0.77, 1)
-theme_override_colors/font_focus_color = Color(0.98, 0.97, 0.81, 1)
-theme_override_colors/font_pressed_color = Color(1, 0.91, 0.63, 1)
-theme_override_colors/font_hover_color = Color(0.98, 0.97, 0.81, 1)
-theme_override_colors/font_outline_color = Color(0.05, 0.12, 0.08, 0.85)
-theme_override_constants/outline_size = 3
+theme_override_colors/font_color = Color(0.49, 0.16, 0.18, 1)
 theme_override_fonts/font = ExtResource("2_font")
 theme_override_font_sizes/font_size = 64
 theme_override_styles/normal = SubResource("StyleBox_spacing")
@@ -39,7 +35,7 @@ alignment = 0
 script = ExtResource("1_button")
 
 [node name="BranchRule" type="TextureRect" parent="." unique_id=213845625]
-self_modulate = Color(0.73, 0.8, 0.59, 0.82)
+self_modulate = Color(0.58, 0.20, 0.22, 0.76)
 show_behind_parent = true
 texture_filter = 2
 layout_mode = 1
@@ -94,3 +90,11 @@ mouse_filter = 2
 texture = ExtResource("3_pinecone")
 expand_mode = 1
 stretch_mode = 5
+
+[node name="TextLayers" parent="." instance=ExtResource("5_text")]
+layout_mode = 1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 64.0
+offset_right = -16.0
+offset_bottom = -10.0

@@ -8,6 +8,16 @@ extends Container
 		update_minimum_size()
 		queue_sort()
 
+var _entrance_offsets: Dictionary[Control, float] = {}
+
+
+func set_entrance_offset(item: Control, distance: float) -> void:
+	if is_zero_approx(distance):
+		_entrance_offsets.erase(item)
+	else:
+		_entrance_offsets[item] = distance
+	queue_sort()
+
 
 func _notification(what: int) -> void:
 	if what != NOTIFICATION_SORT_CHILDREN:
@@ -22,6 +32,7 @@ func _notification(what: int) -> void:
 	for index in items.size():
 		var progress := float(index) / maxi(last, 1)
 		var origin := Vector2(travel.x * (1.0 - progress), travel.y * progress)
+		origin.x += _entrance_offsets.get(items[index], 0.0)
 		fit_child_in_rect(items[index], Rect2(origin, row_size))
 
 

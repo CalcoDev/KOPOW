@@ -1,0 +1,19 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/menu_text.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://scripts/ui/decorated_label/decorated_label.tscn" id="2_label"]
+
+[node name="MenuText" type="Control"]
+mouse_filter = 2
+script = ExtResource("1_script")
+
+[node name="Idle" parent="." instance=ExtResource("2_label")]
+anchor_right = 1.0
+anchor_bottom = 1.0
+vertical_alignment = 1
+
+[node name="Highlight" parent="." instance=ExtResource("2_label")]
+modulate = Color(1, 1, 1, 0)
+anchor_right = 1.0
+anchor_bottom = 1.0
+vertical_alignment = 1

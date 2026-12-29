@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="DecoratedTextStyle" format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/decorated_label/scripts/decorated_text_style.gd" id="1_style"]
+
+[sub_resource type="Gradient" id="Gradient_face"]
+offsets = PackedFloat32Array(0, 0.48, 1)
+colors = PackedColorArray(1, 0.98, 0.79, 1, 1, 0.89, 0.6, 1, 0.88, 0.63, 0.36, 1)
+
+[resource]
+script = ExtResource("1_style")
+face_gradient = SubResource("Gradient_face")
+inner_outline_enabled = true
+inner_outline_thickness = 0.85
+inner_outline_color = Color(1, 0.81, 0.43, 1)
+inner_outline_opacity = 0.45
+outer_outline_1_enabled = true
+outer_outline_1_thickness = 1.25
+outer_outline_1_color = Color(0.64, 0.29, 0.13, 1)
+outer_outline_1_opacity = 0.75
+outer_glow_enabled = true
+outer_glow_color = Color(1, 0.51, 0.17, 1)
+outer_glow_radius = 14.0
+outer_glow_opacity = 0.94
+outer_glow_spread = 1.7
+outer_glow_falloff = 0.72
